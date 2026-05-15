@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <div class="bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+
+    <main class="container">
+
+      <header class="app-header">
+        <div class="header-icon">
+          <i class="fa-solid fa-list-check"></i>
+        </div>
+        <h1 class="app-title">Mes Tâches</h1>
+        <p class="app-subtitle">Organisé, focalisé, productif.</p>
+      </header>
+
+      <div class="glass-card">
+
+        <div class="input-section">
+          <div class="input-wrapper">
+            <i class="fa-solid fa-plus input-icon"></i>
+            <input
+              type="text"
+              id="todo-input"
+              class="todo-input"
+              placeholder="Ajouter une nouvelle tâche..."
+              maxlength="100"
+            />
+          </div>
+          <button id="add-btn" class="add-btn">
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">Toutes</button>
+          <button class="filter-btn" data-filter="active">À faire</button>
+          <button class="filter-btn" data-filter="completed">Terminées</button>
+        </div>
+
+        <ul id="todo-list" class="todo-list"></ul>
+
+        <div class="empty-state" id="empty-state">
+          <i class="fa-regular fa-clipboard"></i>
+          <p>Aucune tâche pour le moment</p>
+        </div>
+
+        <footer class="app-footer">
+          <span id="tasks-count">0 tâche restante</span>
+          <button id="clear-btn" class="clear-btn">
+            <i class="fa-solid fa-trash-can"></i>
+            Nettoyer
+          </button>
+        </footer>
+
+      </div>
+
+    </main>
+
+    <script src="main.js"></script>
+    <footer class="main-footer">
+        <p>Conception & développement : <span>CharlesKF_DEV</span> | © 2026 Tous droits réservés</p>
+     </footer>
+  </body>
+</html>
